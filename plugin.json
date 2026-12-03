@@ -1,0 +1,16 @@
+{
+  "name": "lany-ui-skill",
+  "displayName": "Lany UI/UX Studio Skills",
+  "description": "All-in-one frontend UI/UX studio skill pack integrating 17 top open-source design, component, motion, and browser verification repos (42 skills total).",
+  "version": "1.0.0",
+  "author": {
+    "name": "LanyXiaosheng",
+    "url": "https://github.com/LanyXiaosheng"
+  },
+  "repository": "https://github.com/LanyXiaosheng/lany-ui-skill",
+  "suggestedPrompts": [
+    "用 lany-ui-studio 为我的产品生成整套配色、字体和设计系统规范",
+    "用 impeccable 和 review-animations 评审并精修当前页面的审美与微交互",
+    "用 shadcn、magic-ui 和 motion 实现高质感首屏，并用 playwright-cli 截图验收"
+  ]
+}
